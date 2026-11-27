@@ -1,21 +1,19 @@
 
 /*==================================================
-             ATYAF AUDIO STUDIO
+          ATYAF AUDIO STUDIO
 ===================================================*/
 
 :root{
 
 --primary:#F47721;
 --primary-dark:#D95E12;
---primary-light:#FFB36B;
-
---text:#292522;
---gray:#81766E;
---border:#F1E5DC;
+--text:#2D2D2D;
+--gray:#777;
+--border:#F3E5DC;
 --bg:#FFFAF6;
 --white:#ffffff;
 
---shadow:0 15px 40px rgba(190,94,31,.10);
+--shadow:0 15px 40px rgba(244,119,33,.10);
 --radius:26px;
 --transition:.35s ease;
 
@@ -45,9 +43,7 @@ position:relative;
 
 }
 
-/*============================
-        BACKGROUND
-============================*/
+/*============================*/
 
 .background-glow{
 
@@ -59,23 +55,17 @@ pointer-events:none;
 
 background:
 
-radial-gradient(
-circle at top,
-#fff0e5 0%,
-transparent 45%
-),
+radial-gradient(circle at top,#FFF0E5 0%,transparent 45%),
 
-radial-gradient(
-circle at bottom,
-#ffe5d3 0%,
-transparent 35%
-),
+radial-gradient(circle at bottom,#FFE5D3 0%,transparent 35%),
 
 #FFFAF6;
 
 z-index:-5;
 
 }
+
+/*============================*/
 
 .background-circle{
 
@@ -123,13 +113,12 @@ height:180px;
 background:#FFE6D3;
 
 top:45%;
+
 left:45%;
 
 }
 
-/*============================
-          HEADER
-============================*/
+/*============================*/
 
 header{
 
@@ -142,8 +131,6 @@ justify-content:space-between;
 align-items:center;
 
 padding:40px 70px;
-
-animation:fadeTop .8s ease;
 
 }
 
@@ -163,9 +150,7 @@ font-weight:600;
 
 }
 
-/*============================
-            HERO
-============================*/
+/*============================*/
 
 .hero{
 
@@ -195,7 +180,7 @@ width:90px;
 
 height:2px;
 
-background:var(--primary-light);
+background:#FFB36B;
 
 }
 
@@ -213,9 +198,7 @@ font-size:62px;
 
 font-weight:800;
 
-line-height:1.4;
-
-animation:titleUp .9s ease;
+line-height:1.2;
 
 }
 
@@ -233,63 +216,9 @@ font-size:22px;
 
 color:#888;
 
-animation:titleUp 1.2s ease;
-
 }
 
-/*============================
-        STUDIO BUTTON
-============================*/
-
-.atyaf-btn{
-
-display:block;
-
-margin:0 auto 30px;
-
-background:linear-gradient(
-135deg,
-#FF8A38,
-#E96512
-);
-
-color:#FFFFFF !important;
-
-border:none;
-
-border-radius:50px;
-
-padding:14px 38px;
-
-font-family:'Cairo',sans-serif;
-
-font-size:22px;
-
-font-weight:700;
-
-box-shadow:0 10px 25px rgba(244,119,33,.25);
-
-transition:.3s ease;
-
-cursor:default;
-
-}
-
-.atyaf-btn:hover{
-
-background:var(--primary-dark);
-
-color:#FFFFFF;
-
-transform:translateY(-3px);
-
-box-shadow:0 15px 35px rgba(244,119,33,.35);
-
-}
-
-/*============================
-        SOCIAL SECTION
-============================*/
+/*============================*/
 
 .social-section{
 
@@ -307,10 +236,6 @@ justify-content:center;
 
 width:1500px;
 
-max-width:100%;
-
-padding:0 25px;
-
 display:grid;
 
 grid-template-columns:repeat(4,1fr);
@@ -319,13 +244,11 @@ gap:26px;
 
 }
 
-/*============================
-          SOCIAL CARDS
-============================*/
+/*============================*/
 
 .card{
 
-background:#FFFFFF;
+background:#fff;
 
 border:1px solid var(--border);
 
@@ -341,13 +264,13 @@ color:inherit;
 
 transition:var(--transition);
 
-box-shadow:0 0 0 rgba(0,0,0,0);
+box-shadow:
+
+0 0 0 rgba(0,0,0,0);
 
 position:relative;
 
 overflow:hidden;
-
-backdrop-filter:blur(12px);
 
 }
 
@@ -364,11 +287,7 @@ width:100%;
 
 height:5px;
 
-background:linear-gradient(
-90deg,
-var(--primary-dark),
-var(--primary-light)
-);
+background:linear-gradient(90deg,#D95E12,#FFE5D3);
 
 transform:scaleX(0);
 
@@ -384,8 +303,6 @@ transform:translateY(-12px);
 
 box-shadow:var(--shadow);
 
-border-color:rgba(244,119,33,.25);
-
 }
 
 .card:hover::before{
@@ -394,9 +311,7 @@ transform:scaleX(1);
 
 }
 
-/*============================
-       SOCIAL MEDIA ICONS
-============================*/
+/*============================*/
 
 .icon{
 
@@ -416,79 +331,67 @@ margin:auto;
 
 font-size:38px;
 
-color:#FFFFFF;
+color:#fff;
 
 }
 
 /* Instagram */
 
-.icon.instagram{
+.instagram{
 
-background:linear-gradient(
-45deg,
-#833ab4,
-#fd1d1d,
-#fcb045
-);
-
-color:#FFFFFF;
+background:linear-gradient(45deg,#833ab4,#fd1d1d,#fcb045);
 
 }
 
 /* YouTube */
 
-.icon.youtube{
+.youtube{
 
-background:#FF0000;
-
-color:#FFFFFF;
+background:#ff0000;
 
 }
 
 /* TikTok */
 
-.icon.tiktok{
+.tiktok{
 
-background:#111111;
-
-color:#FFFFFF;
+background:#111;
 
 }
 
 /* Snapchat */
 
-.icon.snapchat{
+.snapchat{
 
 background:#FFD400;
 
-color:#FFFFFF;
+color:#ffffff;
 
 }
 
 /* X */
 
-.icon.x{
+.x{
 
-background:#111111;
-
-color:#FFFFFF;
+background:#111;
 
 }
 
 /* WhatsApp */
 
-.icon.whatsapp,
-.icon.instagram1{
+.whatsapp{
 
 background:#25D366;
 
-color:#FFFFFF;
+}
+
+.instagram1{
+
+background:#25D366;
 
 }
 
-/*============================
-         CARD TEXT
-============================*/
+/*============================*/
 
 .card h3{
 
@@ -508,17 +411,7 @@ font-size:19px;
 
 color:#777;
 
-direction:ltr;
-
-unicode-bidi:isolate;
-
-text-align:center;
-
 }
-
-/*============================
-            ARROW
-============================*/
 
 .arrow{
 
@@ -538,15 +431,11 @@ transform:translateX(-10px);
 
 }
 
-/*============================
-       CONTACT SECTION
-============================*/
+/*============================*/
 
 .contact-box{
 
 width:1500px;
-
-max-width:calc(100% - 40px);
 
 margin:60px auto;
 
@@ -566,8 +455,6 @@ align-items:center;
 
 box-shadow:0 12px 35px rgba(0,0,0,.04);
 
-backdrop-filter:blur(16px);
-
 }
 
 .contact-item{
@@ -578,8 +465,6 @@ align-items:center;
 
 gap:18px;
 
-transition:.35s;
-
 }
 
 .contact-icon{
@@ -588,9 +473,7 @@ width:70px;
 height:70px;
 
 display:flex;
-
 justify-content:center;
-
 align-items:center;
 
 border-radius:50%;
@@ -641,27 +524,13 @@ background:#ececec;
 
 }
 
-.contact-item:hover{
-
-transform:translateY(-4px);
-
-}
-
-.contact-item:hover .contact-icon{
-
-background:var(--primary-dark);
-
-}
-
-/*============================
-          GALLERY
-============================*/
+/*=========================================
+            GALLERY SECTION
+=========================================*/
 
 .gallery-section{
 
 width:1500px;
-
-max-width:100%;
 
 margin:40px auto 80px;
 
@@ -725,8 +594,6 @@ flex:1;
 
 padding:8px;
 
-position:relative;
-
 }
 
 .gallery-track img{
@@ -751,8 +618,6 @@ cursor:pointer;
 
 box-shadow:0 12px 30px rgba(0,0,0,.08);
 
-border:5px solid white;
-
 }
 
 .gallery-track img:hover{
@@ -763,59 +628,9 @@ box-shadow:0 20px 45px rgba(0,0,0,.16);
 
 }
 
-.gallery-track::after{
-
-content:"";
-
-position:absolute;
-
-right:0;
-
-top:0;
-
-width:120px;
-
-height:100%;
-
-background:linear-gradient(
-to left,
-#FFFAF6,
-transparent
-);
-
-pointer-events:none;
-
-}
-
-.gallery-track::before{
-
-content:"";
-
-position:absolute;
-
-left:0;
-
-top:0;
-
-width:120px;
-
-height:100%;
-
-background:linear-gradient(
-to right,
-#FFFAF6,
-transparent
-);
-
-pointer-events:none;
-
-z-index:5;
-
-}
-
-/*============================
-             FOOTER
-============================*/
+/*=========================================
+                FOOTER
+=========================================*/
 
 footer{
 
@@ -841,9 +656,9 @@ color:var(--primary);
 
 }
 
-/*============================
-          SCROLL BAR
-============================*/
+/*=========================================
+          NICE SCROLL BAR
+=========================================*/
 
 ::-webkit-scrollbar{
 
@@ -855,7 +670,7 @@ height:10px;
 
 ::-webkit-scrollbar-thumb{
 
-background:var(--primary);
+background:#F4A16D;
 
 border-radius:100px;
 
@@ -863,13 +678,13 @@ border-radius:100px;
 
 ::-webkit-scrollbar-track{
 
-background:#F5EDE7;
+background:#f3f3f3;
 
 }
 
-/*============================
-           SELECTION
-============================*/
+/*=========================================
+              SELECTION
+=========================================*/
 
 ::selection{
 
@@ -879,9 +694,9 @@ color:white;
 
 }
 
-/*============================
-          CARD SHINE
-============================*/
+/*=========================================
+         CARD SHINE EFFECT
+=========================================*/
 
 .card::after{
 
@@ -898,10 +713,15 @@ width:70%;
 height:220%;
 
 background:linear-gradient(
+
 90deg,
+
 transparent,
+
 rgba(255,255,255,.45),
+
 transparent
+
 );
 
 transform:rotate(20deg);
@@ -916,30 +736,41 @@ left:170%;
 
 }
 
-/*============================
-       GLOBAL TRANSITIONS
-============================*/
+/*=========================================
+            IMAGE BORDER
+=========================================*/
 
-button,
-img,
-a,
-.card,
-.contact-item,
-.contact-icon{
+.gallery-track img{
 
-transition:all .35s ease;
+border:5px solid white;
 
 }
 
-a{
+/*=========================================
+          CONTACT HOVER
+=========================================*/
 
--webkit-tap-highlight-color:transparent;
+.contact-item{
+
+transition:.35s;
 
 }
 
-/*============================
-           ANIMATIONS
-============================*/
+.contact-item:hover{
+
+transform:translateY(-4px);
+
+}
+
+.contact-item:hover .contact-icon{
+
+background:var(--primary-dark);
+
+}
+
+/*=========================================
+          HERO ANIMATION
+=========================================*/
 
 .hero h1{
 
@@ -959,186 +790,143 @@ animation:fadeTop .8s ease;
 
 }
 
-/*============================
-          RESPONSIVE
-============================*/
-
-@media(max-width:1100px){
-
-.social-grid{
-
-grid-template-columns:repeat(2,1fr);
-
-}
-
-.hero h1{
-
-font-size:48px;
-
-}
-
-.contact-box{
-
-flex-wrap:wrap;
-
-gap:25px;
-
-}
-
-}
-
-@media(max-width:600px){
-
-header{
-
-padding:25px 20px;
-
-}
-
-.hero{
-
-padding:0 18px;
-
-margin-top:20px;
-
-}
-
-.atyaf-btn{
-
-font-size:18px;
-
-padding:12px 30px;
-
-}
-
-.hero h1{
-
-font-size:36px;
-
-}
-
-.hero p{
-
-font-size:16px;
-
-line-height:1.9;
-
-}
-
-.social-section{
-
-margin-top:45px;
-
-}
-
-.social-grid{
-
-grid-template-columns:repeat(2,minmax(0,1fr));
-
-gap:14px;
-
-padding:0 15px;
-
-}
+/*=========================================
+          FLOATING SHADOW
+=========================================*/
 
 .card{
 
-padding:25px 8px;
-
-border-radius:22px;
-
-}
-
-.icon{
-
-width:65px;
-
-height:65px;
-
-font-size:29px;
-
-border-radius:18px;
-
-}
-
-.card h3{
-
-font-size:19px;
-
-margin-top:18px;
-
-}
-
-.card p{
-
-font-size:13px;
-
-word-break:break-word;
-
-}
-
-.arrow{
-
-font-size:20px;
-
-margin-top:18px;
+backdrop-filter:blur(12px);
 
 }
 
 .contact-box{
 
-flex-direction:column;
-
-gap:25px;
-
-margin:35px auto;
-
-padding:22px;
+backdrop-filter:blur(16px);
 
 }
 
-.contact-item{
+/*=========================================
+             LINKS
+=========================================*/
 
-width:100%;
+a{
 
-}
-
-.divider{
-
-width:100%;
-
-height:1px;
+-webkit-tap-highlight-color:transparent;
 
 }
 
-.gallery-section{
+/*=========================================
+        IMAGE OVERLAY
+=========================================*/
 
-padding:0 15px;
+.gallery-track{
 
-gap:10px;
-
-}
-
-.slider-btn{
-
-width:42px;
-
-height:42px;
-
-font-size:16px;
+position:relative;
 
 }
 
-footer{
+.gallery-track::after{
 
-font-size:15px;
+content:"";
 
-padding:30px 15px;
+position:absolute;
+
+right:0;
+
+top:0;
+
+width:120px;
+
+height:100%;
+
+background:linear-gradient(to left,#FFFAF6,transparent);
+
+pointer-events:none;
 
 }
 
+.gallery-track::before{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+top:0;
+
+width:120px;
+
+height:100%;
+
+background:linear-gradient(to right,#FFFAF6,transparent);
+
+pointer-events:none;
+
+z-index:5;
+
 }
 
-/*============================
-              END
-============================*/
+/*=========================================
+          SMOOTH TRANSITIONS
+=========================================*/
+
+button,
+img,
+a,
+.card,
+.contact-item,
+.contact-icon{
+
+transition:all .35s ease;
+
+}
+
+/*=========================================
+           STUDIO BUTTON
+=========================================*/
+
+.atyaf-btn{
+
+display:block;
+
+margin:0 auto 30px;
+
+background:#F47721;
+
+color:#FFFFFF;
+
+border:none;
+
+border-radius:50px;
+
+padding:14px 38px;
+
+font-family:'Cairo',sans-serif;
+
+font-size:22px;
+
+font-weight:700;
+
+box-shadow:0 10px 25px rgba(244,119,33,.25);
+
+transition:.3s ease;
+
+}
+
+.atyaf-btn:hover{
+
+background:#D95E12;
+
+color:#FFFFFF;
+
+transform:translateY(-3px);
+
+box-shadow:0 15px 35px rgba(244,119,33,.35);
+
+}
+
+/*=========================================
+              END STYLE
+=========================================*/
