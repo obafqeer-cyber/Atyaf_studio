@@ -11,32 +11,37 @@
 
 <meta name="description" content="جميع حسابات أستوديو أطياف الصوتي في مكان واحد">
 
+<!-- Open Graph -->
 <meta property="og:type" content="website">
 <meta property="og:title" content="أستوديو أطياف الصوتي">
 <meta property="og:description" content="تابع أستوديو أطياف الصوتي على منصات التواصل الاجتماعي">
-<meta property="og:url" content="https://atyaf-ardhah.vercel.app/">
-<meta property="og:image" content="https://atyaf-ardhah.vercel.app/assets/logo.png">
+<meta property="og:url" content="https://atyaf-studio.vercel.app/">
+<meta property="og:image" content="https://atyaf-studio.vercel.app/assets/logo.png">
 <meta property="og:site_name" content="أستوديو أطياف الصوتي">
 
+<!-- Twitter -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="أستوديو أطياف الصوتي">
 <meta name="twitter:description" content="جميع حسابات أستوديو أطياف الصوتي">
-<meta name="twitter:image" content="https://atyaf-ardhah.vercel.app/assets/logo.png">
+<meta name="twitter:image" content="https://atyaf-studio.vercel.app/assets/logo.png">
 
+<!-- Fonts -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
 <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 
+<!-- Font Awesome -->
 <link rel="stylesheet"
 href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 />
 
+<!-- CSS -->
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="css/animations.css">
 <link rel="stylesheet" href="css/responsive.css">
 
-<!-- Orange Theme Override -->
+<!-- Orange Theme & Final Fixes -->
 <style>
 
 :root {
@@ -56,14 +61,22 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 }
 
 .background-circle {
-    background: rgba(244,119,33,0.08) !important;
+    background: rgba(244,119,33,0.08);
 }
 
 /* Hero */
 
 .atyaf-btn {
-    border-color: var(--primary-orange) !important;
-    color: var(--primary-orange) !important;
+    background: var(--primary-orange) !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+    border: none !important;
+}
+
+.atyaf-btn:hover {
+    background: #D95E12 !important;
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
 }
 
 .hero h1 span {
@@ -73,7 +86,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 /* Social Cards */
 
 .card:hover {
-    border-color: var(--primary-orange) !important;
+    border-color: #F3E5DC !important;
     box-shadow: 0 10px 35px rgba(244,119,33,0.15) !important;
 }
 
@@ -82,29 +95,45 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 }
 
 .card:hover .arrow {
-    background: var(--primary-orange) !important;
-    color: #fff !important;
+    color: var(--primary-orange) !important;
 }
 
 /* Social Icons */
 
-.icon.instagram,
-.icon.instagram1,
-.icon.youtube,
+.icon {
+    border: 2px solid #FFFFFF !important;
+    color: #FFFFFF !important;
+}
+
+.icon i {
+    color: #FFFFFF !important;
+    -webkit-text-fill-color: #FFFFFF !important;
+}
+
+.icon.instagram {
+    background: linear-gradient(45deg,#833ab4,#fd1d1d,#fcb045) !important;
+}
+
 .icon.tiktok,
-.icon.snapchat,
 .icon.x {
-    color: var(--primary-orange) !important;
+    background: #111111 !important;
+}
+
+.icon.snapchat {
+    background: #FFD400 !important;
 }
 
 /* Contact Icons */
 
 .contact-icon {
-    color: var(--primary-orange) !important;
+    background: var(--primary-orange);
+    color: #FFFFFF;
 }
 
+/* Divider */
+
 .divider {
-    border-color: rgba(244,119,33,0.15) !important;
+    border-color: rgba(244,119,33,0.15);
 }
 
 /* Hide Old Accounts */
@@ -113,7 +142,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
     display: none !important;
 }
 
-/* Hide Old Contact Information Until Updated */
+/* Hide Old Contact Information */
 
 .contact-box {
     display: none !important;
@@ -131,7 +160,6 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 <div class="background-circle two"></div>
 <div class="background-circle three"></div>
 
-
 <header>
 
 <!--
@@ -146,6 +174,7 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 
 </header>
 
+<!-- HERO -->
 
 <section class="hero">
 
@@ -175,11 +204,11 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
 
 </section>
 
+<!-- SOCIAL MEDIA -->
 
 <section class="social-section">
 
 <div class="social-grid">
-
 
 <!-- X -->
 
@@ -206,7 +235,6 @@ class="card">
 
 </a>
 
-
 <!-- Instagram -->
 
 <a href="https://www.instagram.com/studio.atyaf?dmpr=MWk0ZTA0dmN3dDVyZA=="
@@ -232,7 +260,6 @@ class="card">
 
 </a>
 
-
 <!-- TikTok -->
 
 <a href="https://www.tiktok.com/@studio.atyaf0?_r=1&_t=ZS-9BjbNLVc9y8"
@@ -257,7 +284,6 @@ class="card">
 </div>
 
 </a>
-
 
 <!-- Snapchat -->
 
@@ -285,8 +311,7 @@ class="card">
 </a>
 
 
-<!--
-Old accounts preserved but hidden
+<!-- OLD ACCOUNTS PRESERVED BUT HIDDEN
 
 <a href="https://wa.me/966541411313"
 target="_blank"
@@ -330,19 +355,18 @@ class="card old-account">
 </section>
 
 
-<!--
-Old Contact Section Preserved
+<!-- OLD CONTACT SECTION PRESERVED
 
 <section class="contact-box">
 
-    Existing contact information remains here.
+Existing contact information remains here.
 
 </section>
+
 -->
 
 
-<!--
-Old Gallery Section Preserved
+<!-- OLD GALLERY SECTION PRESERVED
 
 <section class="gallery-section">
     ...
@@ -351,6 +375,7 @@ Old Gallery Section Preserved
 <footer>
     ...
 </footer>
+
 -->
 
 
